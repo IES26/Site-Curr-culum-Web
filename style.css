@@ -255,11 +255,6 @@ img {
     margin-bottom: 40px;
 }
 
-/* BOTÃO CONTRATE - centralizado embaixo do texto */
-.hero .botao {
-    align-self: center;
-}
-
 /* FOTO */
 .fotopessoa img {
     display: block;
